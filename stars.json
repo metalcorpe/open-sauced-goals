@@ -1,15 +1,15 @@
 [
   {
     "full_name": "ministackorg/ministack",
-    "stargazers_count": 5208,
-    "open_issues_count": 17,
-    "forks_count": 564
+    "stargazers_count": 5224,
+    "open_issues_count": 11,
+    "forks_count": 570
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
-    "stargazers_count": 240053,
-    "open_issues_count": 140,
-    "forks_count": 23840
+    "stargazers_count": 241406,
+    "open_issues_count": 141,
+    "forks_count": 24017
   },
   {
     "full_name": "sphragis-oss/sphragis",
@@ -19,15 +19,15 @@
   },
   {
     "full_name": "MemPalace/mempalace",
-    "stargazers_count": 60908,
-    "open_issues_count": 759,
+    "stargazers_count": 60949,
+    "open_issues_count": 745,
     "forks_count": 7685
   },
   {
     "full_name": "pocketbase/pocketbase",
-    "stargazers_count": 61620,
+    "stargazers_count": 61538,
     "open_issues_count": 1,
-    "forks_count": 3780
+    "forks_count": 3783
   },
   {
     "full_name": "readmarginalia/marginalia",
@@ -37,15 +37,15 @@
   },
   {
     "full_name": "sindresorhus/awesome",
-    "stargazers_count": 551037,
+    "stargazers_count": 553239,
     "open_issues_count": 102,
-    "forks_count": 39011
+    "forks_count": 39095
   },
   {
     "full_name": "Netflix/vmaf",
-    "stargazers_count": 5688,
+    "stargazers_count": 5692,
     "open_issues_count": 209,
-    "forks_count": 865
+    "forks_count": 867
   },
   {
     "full_name": "miglen/consensus",
@@ -55,15 +55,15 @@
   },
   {
     "full_name": "dmno-dev/varlock",
-    "stargazers_count": 5383,
-    "open_issues_count": 85,
-    "forks_count": 167
+    "stargazers_count": 5537,
+    "open_issues_count": 87,
+    "forks_count": 174
   },
   {
     "full_name": "microsoft/agent-lightning",
-    "stargazers_count": 19079,
-    "open_issues_count": 199,
-    "forks_count": 1742
+    "stargazers_count": 19116,
+    "open_issues_count": 202,
+    "forks_count": 1747
   },
   {
     "full_name": "cj-vana/claude-swarm",
@@ -73,15 +73,15 @@
   },
   {
     "full_name": "msgspec/msgspec",
-    "stargazers_count": 4241,
-    "open_issues_count": 258,
-    "forks_count": 249
+    "stargazers_count": 4247,
+    "open_issues_count": 255,
+    "forks_count": 252
   },
   {
     "full_name": "reacherhq/check-if-email-exists",
-    "stargazers_count": 10611,
+    "stargazers_count": 10629,
     "open_issues_count": 67,
-    "forks_count": 809
+    "forks_count": 810
   },
   {
     "full_name": "attaryz/pkg-version",
@@ -97,27 +97,27 @@
   },
   {
     "full_name": "AmoyLab/Unla",
-    "stargazers_count": 2275,
+    "stargazers_count": 2276,
     "open_issues_count": 111,
     "forks_count": 197
   },
   {
     "full_name": "Krukov/cashews",
     "stargazers_count": 604,
-    "open_issues_count": 27,
-    "forks_count": 50
+    "open_issues_count": 28,
+    "forks_count": 51
   },
   {
     "full_name": "jesseduffield/lazydocker",
-    "stargazers_count": 53626,
-    "open_issues_count": 320,
-    "forks_count": 1801
+    "stargazers_count": 53611,
+    "open_issues_count": 322,
+    "forks_count": 1802
   },
   {
     "full_name": "docling-project/docling",
-    "stargazers_count": 71840,
-    "open_issues_count": 1244,
-    "forks_count": 5593
+    "stargazers_count": 72018,
+    "open_issues_count": 1312,
+    "forks_count": 5632
   },
   {
     "full_name": "ftsagkris/singleline",
@@ -139,44 +139,44 @@
   },
   {
     "full_name": "googleapis/release-please-action",
-    "stargazers_count": 2577,
-    "open_issues_count": 138,
-    "forks_count": 332
+    "stargazers_count": 2578,
+    "open_issues_count": 137,
+    "forks_count": 334
   },
   {
     "full_name": "stripe/pg-schema-diff",
-    "stargazers_count": 912,
-    "open_issues_count": 105,
-    "forks_count": 82
+    "stargazers_count": 913,
+    "open_issues_count": 107,
+    "forks_count": 83
   },
   {
     "full_name": "theory/pgtap",
-    "stargazers_count": 1180,
+    "stargazers_count": 1183,
     "open_issues_count": 55,
-    "forks_count": 109
+    "forks_count": 110
   },
   {
     "full_name": "cyprieng/github-breakout",
-    "stargazers_count": 855,
+    "stargazers_count": 854,
     "open_issues_count": 1,
     "forks_count": 90
   },
   {
     "full_name": "vinta/awesome-python",
-    "stargazers_count": 339403,
-    "open_issues_count": 24,
-    "forks_count": 29210
+    "stargazers_count": 340308,
+    "open_issues_count": 21,
+    "forks_count": 29237
   },
   {
     "full_name": "novuhq/novu",
-    "stargazers_count": 40497,
-    "open_issues_count": 93,
-    "forks_count": 4591
+    "stargazers_count": 40514,
+    "open_issues_count": 87,
+    "forks_count": 4589
   },
   {
     "full_name": "gopasspw/gopass",
-    "stargazers_count": 7372,
-    "open_issues_count": 55,
-    "forks_count": 581
+    "stargazers_count": 7377,
+    "open_issues_count": 46,
+    "forks_count": 583
   }
 ]
